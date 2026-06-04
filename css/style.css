@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+h1 {
+    font-size: 4rem;
+    text-align: center;
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h2 {
+    font-size: 2rem;
+    text-align: center;
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-style: normal;
+    color: yellow;
+    margin: 134px 0;
+}
+
+p {
+    font-size: 1.5rem;
+    text-align: center;
+    font-family: "Cinzel Decorative", serif;
+    font-weight: 700;
+    font-style: normal;
+    margin: 80px 0 0 0;
+}
+
+.fitxa {
+    height: 600px;
+    width: 232px;
+    margin: 10px;
+    float: left;
+    position: relative;
+}
+
+.card {
+    width: 90%;
+    height: 470px;
+    background-color: white;
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    margin: 0 10px 0 11px;
+    box-shadow:  0px 0px 8px  orange;
+    border-radius: 0 0 20px 20px;
+}
+
+.card:hover {
+    transform: translateY(-26.5%);
+    transition: 1s;
+}
+
+.caixa {
+    height: 300px;
+    width: 100%;
+    z-index: 2;
+    position: absolute;
+    background-color: orange;
+    bottom: 0;
+    border-radius: 0 0 20px 20px;
+}
+
+.foto {
+    width: 98px;
+    height: 98px;
+    border-radius: 50%;
+    background-color: black;
+    margin: 25px 58px 0 58px;
+    border: solid 2px orange;
+}
+
+.i1 {
+    background-image: url(../img/adriaO.jpg);
+    background-size: cover;
+}
+
+.i2 {
+    background-image: url(../img/alejandroE.jpg);
+    background-size: cover;
+}
+
+.i3 {
+    background-image: url(../img/brendaC.jpg);
+    background-size: cover;
+}
+
+.i4 {
+    background-image: url(../img/marcO.jpg);
+    background-size: cover;
+}
+
+.i5 {
+    background-image: url(../img/miriamB.jpg);
+    background-size: cover;
+}
+
+.i6 {
+    background-image: url(../img/silviaP.jpg);
+    background-size: cover;
+}
+
+@media (max-width:480px) {
+    .contenidor {
+        width: 300px;
+        display: block;
+    }
+
+}
